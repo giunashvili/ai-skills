@@ -42,14 +42,3 @@ In Claude Code you can install it as a plugin instead:
 /plugin marketplace add giunashvili/ai-skills
 /plugin install ai-skills@ai-skills
 ```
-
-## Problems
-
-- **Link shows "404":** you don't have access to this repo yet. Ask the owner to add you.
-- **Upload fails:** upload the `.zip` exactly as you downloaded it.
-
-## Adding a skill (maintainers)
-
-1. Create `skills/<name>/SKILL.md` with `name` and `description` at the top.
-2. Run `./install.sh <name>` and `./package.sh <name>`.
-3. Add the skill to the tables and download links above, then commit.
