@@ -9,6 +9,12 @@ skills/<name>/scripts|assets/ # optional
 skills/<name>/agents/openai.yaml  # optional Codex-only metadata
 ```
 
+## Not technical?
+
+Use the plain-language guide for each skill. It covers the Claude app and ChatGPT:
+
+- [Terse: short, straight answers](skills/terse/README.md)
+
 ## Install
 
 ### Claude Code + Codex (symlinks, edits go live instantly)
@@ -40,3 +46,4 @@ This links each skill into `~/.claude/skills/` and `~/.codex/skills/`. Run it ag
    ```
 2. Write the instructions so they work in any agent: say "run a shell command", not a specific tool name. Put notes for only one agent in `references/claude.md` or `references/codex.md`.
 3. Run `./install.sh <name>`, then bump `version` in `.claude-plugin/plugin.json`.
+4. Run `./package.sh <name>` to rebuild `dist/<name>.zip` (the file Claude app users upload). Run it again whenever you change the skill.
