@@ -72,7 +72,7 @@ Output only this table. Add no heading or intro. The only other text allowed is 
 3. **Show Needs me threads first, then FYI.** Show one thread per message, newest first within each bucket. Use this format and nothing else:
 
    ```
-   **<i>/<total>: <subject, shortened>**
+   **<i>/<total>: <subject, shortened>** - [Link](<thread viewUrl>)
    From <sender name / service>, <relative time>.
 
    <1–2 sentences: what it is and what they want from the user, with dates, amounts and names in bold. Include the main action link, such as "Review" or "Approve", when there is one.>
