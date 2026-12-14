@@ -8,13 +8,14 @@ Skills that teach Claude or ChatGPT how to do a specific job.
 |---|---|---|
 | **terse** | Short, direct answers | Claude, ChatGPT |
 | **socratic-tutor** | Teaches you a topic step by step, with quizzes | Claude, ChatGPT |
+| **inbox** | Walks you through unread Gmail one by one, most important first | Claude, ChatGPT, Codex (needs Gmail connected) |
 | **vision** | Turns code or a description into an interactive diagram | Claude |
 | **digitalocean-doctl** | Manages DigitalOcean servers | Claude Code, Codex |
 | **create-hotfix-branch** | Creates a git hotfix branch | Claude Code, Codex |
 
 ## Add to Claude (app or claude.ai)
 
-1. Download a skill: [terse](https://github.com/giunashvili/ai-skills/raw/main/dist/terse.zip) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/dist/socratic-tutor.zip) · [vision](https://github.com/giunashvili/ai-skills/raw/main/dist/vision.zip). Don't unzip it.
+1. Download a skill: [terse](https://github.com/giunashvili/ai-skills/raw/main/dist/terse.zip) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/dist/socratic-tutor.zip) · [inbox](https://github.com/giunashvili/ai-skills/raw/main/dist/inbox.zip) · [vision](https://github.com/giunashvili/ai-skills/raw/main/dist/vision.zip). Don't unzip it.
 2. In Claude, go to **Settings → Capabilities → Skills → Upload skill** and pick the `.zip` file.
 3. Make sure the skill's switch is **on**.
 
@@ -22,7 +23,7 @@ Don't see Skills? Turn on **Code execution and file creation** on the same page 
 
 ## Add to ChatGPT
 
-1. Open the skill's text: [terse](https://github.com/giunashvili/ai-skills/raw/main/skills/terse/SKILL.md) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/skills/socratic-tutor/SKILL.md). Save the page as a file (**Cmd+S** on a Mac, **Ctrl+S** on Windows).
+1. Open the skill's text: [terse](https://github.com/giunashvili/ai-skills/raw/main/skills/terse/SKILL.md) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/skills/socratic-tutor/SKILL.md) · [inbox](https://github.com/giunashvili/ai-skills/raw/main/skills/inbox/SKILL.md). Save the page as a file (**Cmd+S** on a Mac, **Ctrl+S** on Windows).
 2. In ChatGPT, create a **Project**, open its settings and add the saved file under **Files**.
 3. Chat inside that project. ChatGPT follows the skill there.
 
