@@ -1,0 +1,6 @@
+{
+  "name": "ai-skills",
+  "version": "0.1.0",
+  "description": "Shared agent skills for Claude Code and Codex.",
+  "author": { "name": "Giorgi Giunashvili" }
+}

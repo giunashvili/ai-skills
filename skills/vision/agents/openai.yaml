@@ -1,0 +1,3 @@
+interface:
+  display_name: "Vision"
+  short_description: "Diagram models, databases, workflows, and API routes"

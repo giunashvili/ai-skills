@@ -1,0 +1,4 @@
+interface:
+  display_name: "DigitalOcean with doctl"
+  short_description: "Manage DigitalOcean using existing doctl access"
+  default_prompt: "Use $digitalocean-doctl to inspect or manage my DigitalOcean resources, checking existing CLI authentication first."

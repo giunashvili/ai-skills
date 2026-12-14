@@ -1,0 +1,14 @@
+{
+  "name": "ai-skills",
+  "description": "Shared agent skills for Claude Code and Codex.",
+  "owner": {
+    "name": "Giorgi Giunashvili"
+  },
+  "plugins": [
+    {
+      "name": "ai-skills",
+      "source": "./",
+      "description": "Shared agent skills for Claude Code and Codex."
+    }
+  ]
+}
