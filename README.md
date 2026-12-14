@@ -1,49 +1,55 @@
 # ai-skills
 
-Agent skills for **Claude Code** and **Codex**, all in one place. Each skill is a folder with a `SKILL.md` file in the open Agent Skills format.
+Skills that teach Claude or ChatGPT how to do a specific job.
 
-```
-skills/<name>/SKILL.md        # name + description frontmatter, instructions
-skills/<name>/references/     # optional extra docs, loaded on demand
-skills/<name>/scripts|assets/ # optional
-skills/<name>/agents/openai.yaml  # optional Codex-only metadata
-```
+## Skills
 
-## Not technical?
+| Skill | What it does | Works in |
+|---|---|---|
+| **terse** | Short, direct answers | Claude, ChatGPT |
+| **socratic-tutor** | Teaches you a topic step by step, with quizzes | Claude, ChatGPT |
+| **vision** | Turns code or a description into an interactive diagram | Claude |
+| **digitalocean-doctl** | Manages DigitalOcean servers | Claude Code, Codex |
+| **create-hotfix-branch** | Creates a git hotfix branch | Claude Code, Codex |
 
-Use the plain-language guide for each skill. It covers the Claude app and ChatGPT:
+## Add to Claude (app or claude.ai)
 
-- [Terse: short, straight answers](skills/terse/README.md)
+1. Download a skill: [terse](https://github.com/giunashvili/ai-skills/raw/main/dist/terse.zip) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/dist/socratic-tutor.zip) · [vision](https://github.com/giunashvili/ai-skills/raw/main/dist/vision.zip). Don't unzip it.
+2. In Claude, go to **Settings → Capabilities → Skills → Upload skill** and pick the `.zip` file.
+3. Make sure the skill's switch is **on**.
 
-## Install
+Don't see Skills? Turn on **Code execution and file creation** on the same page first.
 
-### Claude Code + Codex (symlinks, edits go live instantly)
+## Add to ChatGPT
+
+1. Open the skill's text: [terse](https://github.com/giunashvili/ai-skills/raw/main/skills/terse/SKILL.md) · [socratic-tutor](https://github.com/giunashvili/ai-skills/raw/main/skills/socratic-tutor/SKILL.md). Save the page as a file (**Cmd+S** on a Mac, **Ctrl+S** on Windows).
+2. In ChatGPT, create a **Project**, open its settings and add the saved file under **Files**.
+3. Chat inside that project. ChatGPT follows the skill there.
+
+For a single chat, attach the file to your message and add: "Follow this skill."
+
+## Add to Claude Code / Codex (developers)
 
 ```bash
-git clone <repo-url> ~/Projects/ai-skills
-~/Projects/ai-skills/install.sh            # all skills
-~/Projects/ai-skills/install.sh terse      # just some
+git clone https://github.com/giunashvili/ai-skills.git ~/Projects/ai-skills
+~/Projects/ai-skills/install.sh
 ```
 
-This links each skill into `~/.claude/skills/` and `~/.codex/skills/`. Run it again after you add a skill.
+This adds every skill to both tools. Run `git pull` to update; the skills are linked, so you don't need to reinstall.
 
-### Claude Code only (plugin marketplace)
-
+In Claude Code you can install it as a plugin instead:
 ```
-/plugin marketplace add <github-user>/ai-skills
+/plugin marketplace add giunashvili/ai-skills
 /plugin install ai-skills@ai-skills
 ```
 
-## Adding a skill
+## Problems
 
-1. Create `skills/<name>/SKILL.md`:
-   ```markdown
-   ---
-   name: <name>
-   description: What it does and when to use it.
-   ---
-   Instructions...
-   ```
-2. Write the instructions so they work in any agent: say "run a shell command", not a specific tool name. Put notes for only one agent in `references/claude.md` or `references/codex.md`.
-3. Run `./install.sh <name>`, then bump `version` in `.claude-plugin/plugin.json`.
-4. Run `./package.sh <name>` to rebuild `dist/<name>.zip` (the file Claude app users upload). Run it again whenever you change the skill.
+- **Link shows "404":** you don't have access to this repo yet. Ask the owner to add you.
+- **Upload fails:** upload the `.zip` exactly as you downloaded it.
+
+## Adding a skill (maintainers)
+
+1. Create `skills/<name>/SKILL.md` with `name` and `description` at the top.
+2. Run `./install.sh <name>` and `./package.sh <name>`.
+3. Add the skill to the tables and download links above, then commit.
