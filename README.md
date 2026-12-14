@@ -8,7 +8,7 @@ Skills that teach Claude or ChatGPT how to do a specific job.
 |---|---|---|
 | **terse** | Short, direct answers | Claude, ChatGPT |
 | **socratic-tutor** | Teaches you a topic step by step, with quizzes | Claude, ChatGPT |
-| **inbox** | Walks you through unread Gmail one by one, most important first | Claude, ChatGPT, Codex (needs Gmail connected) |
+| **inbox** | Gmail commands: `walk` (one by one) and `sum` (quick table) | Claude, ChatGPT, Codex (needs Gmail connected) |
 | **vision** | Turns code or a description into an interactive diagram | Claude |
 | **digitalocean-doctl** | Manages DigitalOcean servers | Claude Code, Codex |
 | **create-hotfix-branch** | Creates a git hotfix branch | Claude Code, Codex |
